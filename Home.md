@@ -1,3 +1,3 @@
 Welcome to the Machine-Learning-YOLO wiki!
 
-## Minh óc chó (vietnamese) => Minh Brain Dog (english)
+## Nam óc chó (vietnamese) => Nam Brain Dog (english)
